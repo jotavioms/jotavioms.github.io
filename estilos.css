@@ -1,0 +1,205 @@
+* { box-sizing: border-box; }
+
+:root {
+  color-scheme: dark;
+  scroll-padding: 26px;
+  --bg: #1a1a1a;
+  --ink: #fafafa;
+  --text: #bcbcbc;
+  --card: #212121;
+  --line: #414141;
+  --accent: #b6cddd;
+  --accent-edge: #97b6ca;
+}
+
+body {
+  margin: 0;
+  font: 17px/1.55 "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+.wrap { width: min(90%, 1180px); margin: auto; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { line-height: 1.08; letter-spacing: -.04em; text-wrap: balance; }
+h2 { font-size: clamp(30px, 3vw, 42px); }
+h3 { font-size: clamp(26px, 2vw, 33px); }
+p { color: var(--text); text-wrap: pretty; }
+a { color: inherit; text-decoration: none; text-underline-offset: .24em; }
+a:hover { color: var(--accent); text-decoration: underline; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+
+header, footer, nav, .links, .brand {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  flex-wrap: wrap;
+}
+
+header, footer { justify-content: space-between; font-size: 15px; }
+header { padding: 23px 0; border-bottom: 1px solid var(--line); font-weight: 600; }
+footer { padding: 25px 0 44px; border-top: 1px solid var(--line); }
+nav { gap: clamp(18px, 3vw, 40px); }
+.brand svg { width: 38px; height: 38px; fill: var(--accent); }
+.links { gap: 18px; font-size: 15px; font-weight: 600; }
+.links a, footer a, summary::after { color: var(--accent); }
+.eyebrow, .area, .year { font: 600 13px/1.5 Consolas, monospace; letter-spacing: .09em; }
+
+/* Apresentação */
+.hero {
+  display: grid;
+  grid-template-columns: 56% 44%;
+  align-items: center;
+  padding: 30px 0 48px;
+}
+
+.eyebrow { color: #d4d4d4; letter-spacing: .16em; }
+.eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 28px;
+  border-top: 2px solid #b5b5b5;
+  margin-right: 12px;
+  vertical-align: middle;
+}
+
+h1 {
+  font-size: clamp(62px, 7.3vw, 105px);
+  margin: 16px 0 20px;
+  line-height: .99;
+  letter-spacing: -.045em;
+}
+
+h1 .accent { color: #adadad; }
+.lead { font-size: clamp(18px, 1.52vw, 21px); line-height: 1.5; max-width: 52ch; }
+.lead span { color: var(--ink); font-weight: 600; }
+.hero .links { margin-top: 30px; gap: 24px; }
+.links .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 18px;
+  gap: 22px;
+  border-radius: 8px;
+  font-weight: 700;
+  color: #171717;
+  background: linear-gradient(var(--accent), var(--accent-edge));
+  box-shadow: inset 0 1px 0 #ffffff70, 0 3px 9px #0002;
+}
+.button:hover { background: #fff; }
+
+.portrait-frame {
+  display: grid;
+  justify-items: center;
+  background: radial-gradient(ellipse, #676767 0%, #3f3f3f 32%, transparent 70%);
+}
+.portrait {
+  width: min(100%, 365px);
+  height: auto;
+  mask-image: radial-gradient(ellipse 62% 70% at 50% 30%, #000 63%, transparent 100%);
+}
+
+/* Projetos */
+.appsec { --tone: #8dc9ba; }
+.blue-team { --tone: #91bcef; }
+.pentest { --tone: #e49b91; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+.cards article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 30px 26px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  border-top: 2px solid var(--tone);
+  border-top-color: color-mix(in srgb, var(--tone) 76%, var(--line));
+  background: linear-gradient(135deg, #2c2c2c 0%, var(--card) 64%);
+}
+.cards article:is(:hover, :focus-within) { border-color: var(--tone); }
+.cards h3 { margin: 20px 0 12px; }
+.cards .links { margin-top: auto; padding-top: 25px; }
+.topic { display: flex; align-items: center; gap: 12px; color: var(--tone); }
+.topic svg { width: 30px; height: 30px; flex: none; }
+.area { text-transform: uppercase; }
+.action {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--accent) 44%, transparent);
+  text-underline-offset: .34em;
+}
+.action:hover { color: var(--ink); text-decoration-color: currentColor; }
+
+/* Trajetória e formação */
+.more {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7%;
+  margin: 80px 0;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
+}
+.more h2 { font-size: 30px; margin-bottom: 25px; }
+.more p + p { margin-top: 16px; }
+details { border-bottom: 1px solid var(--line); }
+summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 15px;
+  padding: 16px 0;
+  font-weight: 600;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font: 22px/1 Consolas, monospace; }
+details[open] > summary::after { content: "−"; }
+summary:hover { color: var(--accent); }
+details p { padding-bottom: 20px; }
+.year { color: #dedede; text-transform: uppercase; }
+
+@media (max-width: 1050px) {
+  .cards { gap: 12px; }
+  .cards article { padding: 22px 17px; }
+  .area { font-size: 12px; }
+}
+
+@media (max-width: 970px) {
+  .hero { grid-template-columns: 58% 42%; padding: 38px 0; }
+  h1 { font-size: 7.25vw; }
+  .hero .links { gap: 16px; }
+  .eyebrow { letter-spacing: .08em; }
+  .portrait { width: 100%; }
+}
+
+@media (max-width: 840px) {
+  .cards, .more { grid-template-columns: 1fr; }
+  .more { margin: 48px 0; gap: 34px; padding-top: 30px; }
+  .cards article { padding: 26px; }
+  .lead { max-width: 55ch; }
+}
+
+@media (max-width: 680px) {
+  .hero .links { gap: 12px; font-size: 14px; }
+  .links .button { padding: 12px; gap: 10px; }
+}
+
+@media (max-width: 590px) {
+  header { flex-wrap: nowrap; gap: 6px; padding: 16px 0; }
+  nav, .links { font-size: 14px; gap: 14px; }
+  nav { gap: 10px; }
+  .brand svg { width: 32px; height: 32px; }
+  .hero { grid-template-columns: 1fr; padding: 12px 0 38px; }
+  .portrait-frame { grid-row: 1; margin-bottom: 24px; }
+  .portrait { width: min(64vw, 230px); }
+  h1 { font-size: clamp(48px, 13vw, 72px); margin: 10px 0 14px; }
+  .eyebrow { letter-spacing: .09em; }
+  .hero .links { margin-top: 22px; gap: 14px; }
+  .links .button { padding: 12px 14px; gap: 12px; }
+  .more h2 { font-size: 27px; }
+}
