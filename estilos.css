@@ -93,7 +93,6 @@ h1 {
 
 h1 .accent { color: #adadad; }
 .lead { font-size: clamp(18px, 1.52vw, 21px); line-height: 1.5; max-width: 52ch; }
-.lead + .lead { margin-top: .8em; }
 .hero .links { margin-top: 30px; gap: 24px; }
 .links .button {
   display: inline-flex;
