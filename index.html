@@ -4,13 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <title>João Souza · Cibersegurança</title>
-  <meta name="description" content="Projetos de AppSec, detecção de ameaças e pentest de João Souza. Conheça o MiniDesk, o estudo de caso com Wazuh e os scripts de pentest.">
+  <title>João Souza · Engenharia de software e cibersegurança</title>
+  <meta name="description" content="João Souza. Engenharia de software no setor financeiro, liderança de equipes e projetos de segurança de aplicações, detecção de ameaças e pentest.">
   <link rel="canonical" href="https://jotavioms.github.io/">
+  <link rel="alternate" hreflang="pt-BR" href="https://jotavioms.github.io/">
+  <link rel="alternate" hreflang="en" href="https://jotavioms.github.io/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://jotavioms.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="João Souza · Cibersegurança">
-  <meta property="og:description" content="Projetos de AppSec, detecção de ameaças e pentest de João Souza. Conheça o MiniDesk, o estudo de caso com Wazuh e os scripts de pentest.">
+  <meta property="og:title" content="João Souza · Engenharia de software e cibersegurança">
+  <meta property="og:description" content="João Souza. Engenharia de software no setor financeiro, liderança de equipes e projetos de segurança de aplicações, detecção de ameaças e pentest.">
   <meta property="og:url" content="https://jotavioms.github.io/">
   <meta property="og:image" content="https://jotavioms.github.io/joao-souza.webp">
   <meta property="og:image:alt" content="João Souza em pixel art">
@@ -26,13 +29,17 @@
         <a href="#trajetoria">Trajetória</a>
         <a href="#formacao">Formação</a>
       </nav>
+      <div class="language" role="group" aria-label="Idioma">
+        <a lang="pt-BR" hreflang="pt-BR" aria-label="Português do Brasil" aria-current="page" href="index.html">BR</a>
+        <a lang="en" hreflang="en" aria-label="English" href="en.html">EN</a>
+      </div>
     </header>
     <main>
       <section class="hero">
         <div>
-          <p class="eyebrow">CIBERSEGURANÇA &nbsp; / &nbsp; DCPT + eJPT</p>
+          <p class="eyebrow">Engenharia de software <span>/</span> Cibersegurança</p>
           <h1>João Souza<span class="accent">.</span></h1>
-          <p class="lead">Em 13 anos de tecnologia, testei software, desenvolvi aplicações e liderei equipes de engenharia. Hoje aplico essa experiência em <span>AppSec, detecção de ameaças e pentest.</span></p>
+          <p class="lead">Há mais de 13 anos, ajudo times a construir, escalar e monitorar software, da primeira conversa sobre o produto à sustentação em produção. Passei boa parte desse tempo no setor financeiro, onde liderei equipes em diferentes stacks, criei processos e padronizei práticas de engenharia para tornar as entregas mais sustentáveis.</p>
           <div class="links">
             <a class="button" href="#projetos">Ver projetos <span>↓</span></a>
             <a href="https://www.linkedin.com/in/joaosouzasec/">LinkedIn ↗</a>
@@ -52,7 +59,7 @@
               <span class="area">AppSec</span>
             </div>
             <h3>MiniDesk</h3>
-            <p>Como AppSec entrega valor sem se tornar um gargalo? Automatizei verificações de segurança nos PRs. Mesmo com os testes aprovados, um alerta do CodeQL bloqueou o merge.</p>
+            <p>Como evitar que cada entrega dependa de uma revisão manual de AppSec? Modelei as ameaças de uma aplicação legada e automatizei as verificações nos PRs com testes de segurança e SAST.</p>
             <div class="links">
               <a class="action" href="https://github.com/jotavioms/minidesk-appsec-lab#resumo">Ver laboratório ↗</a>
             </div>
@@ -62,8 +69,8 @@
               <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="13"/><circle cx="16" cy="16" r="6"/><path d="M16 16 27 5M2 16h5m9 9v5"/></g></svg>
               <span class="area">Blue Team</span>
             </div>
-            <h3>Wazuh</h3>
-            <p>Como identificar uma conta criada entre duas revisões de acesso? No meu TCC, o aviso chegou por webhook e o evento no Wazuh identificou a conta.</p>
+            <h3>Ameaças internas</h3>
+            <p>Como saber se alguém criou uma conta entre duas revisões de acesso? No meu TCC, combinei um processo de revisão periódica com alertas de um SIEM para avisar a equipe no momento da criação.</p>
             <div class="links">
               <a class="action" href="https://jotavioms.github.io/wazuh-insider-threat-detection-lab/#demonstracao">Ver demonstração ↗</a>
             </div>
@@ -74,7 +81,7 @@
               <span class="area">Pentest</span>
             </div>
             <h3>Pentest Scripts</h3>
-            <p>Na formação da DESEC, escrevi e refatorei scripts em Bash, Python, C e PowerShell para automatizar etapas de pentest em laboratório.</p>
+            <p>Repositório de scripts, automações, processos e evidências usados em meus estudos, laboratórios, CTFs e provas de certificações técnicas.</p>
             <div class="links">
               <a class="action" href="https://github.com/jotavioms/pentest-scripts">Ver repositório ↗</a>
             </div>
@@ -85,27 +92,47 @@
         <section id="trajetoria">
           <h2>Trajetória</h2>
           <details>
-            <summary>Stone · Engineering Manager</summary>
-            <p><span class="year">2024 a 2026</span><br>Liderei equipes de frontend e mobile. Usei métricas DORA para acompanhar as entregas e participei de decisões de arquitetura e revisões de código.</p>
+            <summary>Stone · Gestão de engenharia</summary>
+            <p><span class="year">2024 a 2026</span><br>Usei métricas de engenharia para equilibrar a demanda com a capacidade das equipes e negociar prioridades com as áreas de negócio. Para dar continuidade a essas práticas e escalar seus resultados na tribo, capacitei outras lideranças e formei sucessores na engenharia.</p>
           </details>
           <details>
-            <summary>Creditas · Engenharia e liderança</summary>
-            <p><span class="year">2018 a 2024</span><br>Entrei como desenvolvedor júnior e cheguei a Engineering Lead. Trabalhei com frontend, testes automatizados, observabilidade e revisão de código.</p>
+            <summary>Creditas · De desenvolvedor júnior a Engineering Lead</summary>
+            <p><span class="year">2018 a 2024</span><br>Contribuí para a evolução das aplicações web e das práticas de teste e revisão de código. Em sessões de pair programming e dojos, compartilhei soluções com a equipe. Na liderança técnica, ajudei a formar e expandir os times de Growth e a escalar os sistemas da área.</p>
           </details>
           <details>
-            <summary>Sicoob · Desenvolvimento</summary>
-            <p><span class="year">2016 a 2018</span><br>Desenvolvi sistemas para cooperativas, da modelagem de dados às integrações em PHP.</p>
+            <summary>Sicoob · Desenvolvimento full stack</summary>
+            <p><span class="year">2016 a 2018</span><br>Dei suporte ao ERP regional e trabalhei diretamente com as cooperativas na integração de um novo sistema para a DES-IF. Também modernizei o frontend de aplicações internas e desenvolvi do zero um sistema que o próprio RH especificou, testou e validou.</p>
           </details>
           <details>
             <summary>PSafe e TDSA · QA e suporte</summary>
-            <p><span class="year">2014 a 2016</span><br>Comecei no suporte a usuários da TDSA. Na PSafe, investiguei defeitos e automatizei testes web com Selenium.</p>
+            <p><span class="year">2014 a 2016</span><br>Na TDSA, acompanhei implantações de ERP e dei suporte aos usuários. Na PSafe, automatizei testes web e criei ferramentas para agilizar o trabalho da equipe de QA.</p>
           </details>
         </section>
         <section id="formacao">
           <h2>Formação e certificações</h2>
-          <p><strong>DCPT</strong> · DESEC Security<br><strong>eJPT</strong> · INE Security</p>
           <p><strong>Segurança da Informação e Cibersegurança com IA</strong><br>Pós-graduação na XP Educação, 2025</p>
           <p><strong>Análise e Desenvolvimento de Sistemas</strong><br>Graduação na Estácio de Sá, 2017</p>
+          <div class="certificates">
+            <a href="https://desecsecurity.com/valida-certificacao">
+              <strong>DCPT</strong>
+              <time datetime="2026-08">ago. 2026</time>
+              <span>Validador da DESEC ↗</span>
+            </a>
+            <a href="https://certs.ine.com/e7ddbc5a-45a5-4c70-991e-c1d3a339e1de#acc.juIBz40A">
+              <strong>eJPT</strong>
+              <time datetime="2026-07">jul. 2026</time>
+              <span>Credencial da INE ↗</span>
+            </a>
+          </div>
+          <details class="training">
+            <summary>Formação complementar</summary>
+            <ul>
+              <li><strong>Security Engineer</strong> · TryHackMe</li>
+              <li><strong>Pentest Experience e Pentest Profissional</strong> · DESEC Security</li>
+              <li><strong>Fundamentos Web Front-End e Web Front-End Avançado</strong> · Udacity</li>
+              <li><strong>JavaScript: Understanding the Weird Parts</strong> · Udemy</li>
+            </ul>
+          </details>
         </section>
       </div>
     </main>
