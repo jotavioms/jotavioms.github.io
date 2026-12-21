@@ -65,6 +65,16 @@ nav { gap: clamp(18px, 3vw, 40px); margin-left: auto; }
 
 .eyebrow { color: #d4d4d4; letter-spacing: .09em; text-transform: uppercase; }
 .eyebrow span { color: var(--accent-edge); margin: 0 .3em; }
+.eyebrow a {
+  display: inline-block;
+  margin-left: 1em;
+  color: var(--accent);
+  text-transform: none;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: .3em;
+}
+.eyebrow a:hover { text-decoration-color: currentColor; }
 .eyebrow::before {
   content: "";
   display: inline-block;
@@ -83,6 +93,7 @@ h1 {
 
 h1 .accent { color: #adadad; }
 .lead { font-size: clamp(18px, 1.52vw, 21px); line-height: 1.5; max-width: 52ch; }
+.lead + .lead { margin-top: .8em; }
 .hero .links { margin-top: 30px; gap: 24px; }
 .links .button {
   display: inline-flex;
@@ -189,7 +200,7 @@ details p { padding-bottom: 20px; }
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
-  margin: 16px 0 4px;
+  margin: 0 0 16px;
 }
 .certificates a {
   display: flex;
@@ -224,6 +235,7 @@ details p { padding-bottom: 20px; }
   .hero .links { gap: 16px; }
   .eyebrow { font-size: clamp(11px, 1.4vw, 13px); letter-spacing: .05em; }
   .eyebrow::before { display: none; }
+  .eyebrow a { display: block; width: fit-content; margin: 6px 0 0; font-size: 13px; }
   .portrait { width: 100%; }
 }
 
@@ -249,6 +261,7 @@ details p { padding-bottom: 20px; }
   .portrait { width: min(64vw, 230px); }
   h1 { font-size: clamp(48px, 13vw, 72px); margin: 10px 0 14px; }
   .eyebrow { font-size: clamp(10px, 2.9vw, 13px); }
+  .lead { font-size: 17px; }
   .hero .links { margin-top: 22px; gap: 14px; }
   .links .button { padding: 12px 14px; gap: 12px; }
   .more h2 { font-size: 27px; }
